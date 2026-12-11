@@ -1,0 +1,35 @@
+# Python & Virtual Environments
+.venv/
+venv/
+runtime/
+__pycache__/
+*.py[cod]
+
+# Upstream Runtime & Model Weights (Downloaded via setup_env.bat)
+hugging_face/
+pretrained_models/
+*.pth
+*.pt
+*.safetensors
+*.ckpt
+*.part
+
+# Local Logs, User Settings & Outputs
+desktop_app.log
+ui_settings.json
+inputs/
+results/
+outputs/
+*.mp4
+*.mov
+*.webm
+*.avi
+*.mkv
+*.exe
+*.zip
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
